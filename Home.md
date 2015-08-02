@@ -14,6 +14,7 @@ The data wranger is anyone who needs to answer questions about the data getting 
 There are ETL tools, reporting tools and query tools but not much that brings everything into one place. JLW allows the data wrangler to group these into 'Concerns'.  
 
 ### So what is a "Concern"
+A concern is something you need to investigate, resolve or monitor. It may be related to data in a specific table, data that goes through a process or data that relates to a particular department or customer.
 A concern will link together query scripts, reports and fix scripts. Each of these may belong to multiple concerns (e.g. where multiple symptons require the same underlying data fix).
 
  
