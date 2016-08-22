@@ -1,7 +1,7 @@
 Welcome to the JLW wiki!
 
 ### What state is this code in?
-This is a band new project and is not in any way complete.  
+This is now at early release stage.  
 
 ### What will it do when done
 The first phase will allow a data wrangler to manage concerns (see below).
